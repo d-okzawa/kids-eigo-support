@@ -1,0 +1,38 @@
+:root {
+  --bg: #fffaf0;
+  --text: #2b2016;
+  --sub: #6b5a48;
+  --primary: #1f5fe0;
+  --border: #eadfc8;
+  --card: #fff4d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b160f;
+    --text: #f6efe4;
+    --sub: #c9b9a3;
+    --primary: #7fb2ff;
+    --border: #3d3223;
+    --card: #2a2116;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Maru Gothic ProN", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.8;
+  font-size: 16px;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+header.site { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; }
+header.site img { width: 44px; height: 44px; border-radius: 11px; border: 1px solid var(--border); }
+header.site a { color: var(--text); text-decoration: none; font-weight: 700; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--border); }
+p, li { color: var(--text); overflow-wrap: anywhere; }
+.meta { color: var(--sub); font-size: 0.9rem; }
+a { color: var(--primary); }
+.box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; }
+footer { margin-top: 48px; color: var(--sub); font-size: 0.85rem; }
